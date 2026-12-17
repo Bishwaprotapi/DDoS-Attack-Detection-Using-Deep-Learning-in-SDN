@@ -1,0 +1,9 @@
+# Mirrors CFG in the notebook (SDN_MODE=full). The notebook writes the config actually used to results/metrics/experiment_config_used.yaml
+mode: full
+seeds: [0, 1, 2]
+epochs: 14
+patience: 4
+cap_per_class: 10000
+split: {scheme: chronological blocks inside (capture,class) sessions, block: 256, fractions: [0.70, 0.15, 0.15]}
+preprocessing: {identifiers_excluded: [Flow ID, Src IP, Dst IP, Src Port, Dst Port, Timestamp], clip_quantile: 0.999, transform: log1p, scaler: standardise (train only), corr_threshold: 0.95}
+optimiser: {name: AdamW, weight_decay: 1.0e-4, scheduler: ReduceLROnPlateau(val macro-F1), grad_clip: 5.0, loss: class-weighted CE (1/sqrt(freq))}

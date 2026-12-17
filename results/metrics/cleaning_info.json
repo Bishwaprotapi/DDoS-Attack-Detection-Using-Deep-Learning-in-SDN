@@ -1,0 +1,18 @@
+{
+ "negative_values_clipped": {
+  "Flow Duration": 8,
+  "Flow Byts/s": 2,
+  "Flow Pkts/s": 8,
+  "Flow IAT Mean": 8,
+  "Flow IAT Max": 8,
+  "Flow IAT Min": 7799,
+  "Fwd IAT Min": 1,
+  "Bwd IAT Tot": 9,
+  "Bwd IAT Mean": 9,
+  "Bwd IAT Max": 9,
+  "Bwd IAT Min": 13,
+  "Init Fwd Win Byts": 343889,
+  "Init Bwd Win Byts": 155865
+ },
+ "duplicates_removed": 159068
+}

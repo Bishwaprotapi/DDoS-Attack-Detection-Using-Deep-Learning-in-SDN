@@ -1,0 +1,210 @@
+{
+ "Normal_data": {
+  "rows": 68424,
+  "cols": 84,
+  "labels": {
+   "Normal": 68424
+  },
+  "nulls": 0,
+  "inf": 0,
+  "dup_rows": 1,
+  "dup_excl_flowid_ts": 1,
+  "dup_flowid": 32660,
+  "const_cols": [
+   "Fwd PSH Flags",
+   "Fwd URG Flags",
+   "Bwd URG Flags",
+   "URG Flag Cnt",
+   "CWE Flag Count",
+   "ECE Flag Cnt",
+   "Fwd Byts/b Avg",
+   "Fwd Pkts/b Avg",
+   "Fwd Blk Rate Avg",
+   "Bwd Byts/b Avg",
+   "Bwd Pkts/b Avg",
+   "Bwd Blk Rate Avg",
+   "Init Fwd Win Byts",
+   "Fwd Seg Size Min"
+  ],
+  "ts_min": "2019-12-31 14:25:49",
+  "ts_max": "2020-07-02 19:53:00",
+  "ts_bad": 0,
+  "n_src_ip": 922,
+  "n_dst_ip": 1075,
+  "neg_values": {
+   "Flow Duration": 8,
+   "Flow Byts/s": 2,
+   "Flow Pkts/s": 8,
+   "Flow IAT Mean": 8,
+   "Flow IAT Max": 8,
+   "Flow IAT Min": 7729,
+   "Bwd IAT Tot": 9,
+   "Bwd IAT Mean": 9,
+   "Bwd IAT Max": 9,
+   "Bwd IAT Min": 9,
+   "Init Fwd Win Byts": 68424,
+   "Init Bwd Win Byts": 34309
+  },
+  "protocol": {
+   "6": 34115,
+   "17": 33920,
+   "0": 389
+  },
+  "label_src_ips": {
+   "Normal": {
+    "192.168.20.133": 53790,
+    "185.127.17.56": 3917,
+    "192.168.20.2": 3223
+   }
+  }
+ },
+ "OVS": {
+  "rows": 138722,
+  "cols": 84,
+  "labels": {
+   "DoS": 52471,
+   "DDoS": 48413,
+   "Probe": 36372,
+   "BFA": 1110,
+   "Web-Attack": 192,
+   "BOTNET": 164
+  },
+  "nulls": 0,
+  "inf": 0,
+  "dup_rows": 0,
+  "dup_excl_flowid_ts": 0,
+  "dup_flowid": 39220,
+  "const_cols": [
+   "Fwd PSH Flags",
+   "Fwd URG Flags",
+   "CWE Flag Count",
+   "ECE Flag Cnt",
+   "Fwd Byts/b Avg",
+   "Fwd Pkts/b Avg",
+   "Fwd Blk Rate Avg",
+   "Bwd Byts/b Avg",
+   "Bwd Pkts/b Avg",
+   "Bwd Blk Rate Avg",
+   "Init Fwd Win Byts",
+   "Fwd Seg Size Min"
+  ],
+  "ts_min": "2019-12-25 17:16:48",
+  "ts_max": "2020-12-01 01:27:00",
+  "ts_bad": 0,
+  "n_src_ip": 48420,
+  "n_dst_ip": 9,
+  "neg_values": {
+   "Flow IAT Min": 11,
+   "Fwd IAT Min": 1,
+   "Bwd IAT Min": 3,
+   "Init Fwd Win Byts": 138722,
+   "Init Bwd Win Byts": 48525
+  },
+  "protocol": {
+   "6": 90197,
+   "0": 48441,
+   "17": 84
+  },
+  "label_src_ips": {
+   "BFA": {
+    "200.175.2.130": 1095,
+    "172.17.0.2": 15
+   },
+   "BOTNET": {
+    "200.175.2.130": 82,
+    "192.168.20.132": 41,
+    "192.168.20.131": 41
+   },
+   "DDoS": {
+    "122.37.162.153": 1,
+    "201.199.251.61": 1,
+    "187.149.196.242": 1
+   },
+   "DoS": {
+    "200.175.2.130": 47355,
+    "192.168.20.134": 5116
+   },
+   "Probe": {
+    "200.175.2.130": 36233,
+    "172.17.0.2": 116,
+    "172.17.0.1": 23
+   },
+   "Web-Attack": {
+    "200.175.2.130": 182,
+    "172.17.0.2": 5,
+    "172.17.0.1": 4
+   }
+  }
+ },
+ "metasploitable-2": {
+  "rows": 136743,
+  "cols": 84,
+  "labels": {
+   "DDoS": 73529,
+   "Probe": 61757,
+   "DoS": 1145,
+   "BFA": 295,
+   "U2R": 17
+  },
+  "nulls": 0,
+  "inf": 0,
+  "dup_rows": 0,
+  "dup_excl_flowid_ts": 0,
+  "dup_flowid": 37036,
+  "const_cols": [
+   "Fwd PSH Flags",
+   "Fwd URG Flags",
+   "Bwd URG Flags",
+   "URG Flag Cnt",
+   "CWE Flag Count",
+   "ECE Flag Cnt",
+   "Fwd Byts/b Avg",
+   "Fwd Pkts/b Avg",
+   "Fwd Blk Rate Avg",
+   "Bwd Byts/b Avg",
+   "Bwd Pkts/b Avg",
+   "Bwd Blk Rate Avg",
+   "Init Fwd Win Byts",
+   "Fwd Seg Size Min"
+  ],
+  "ts_min": "2020-09-01 16:29:00",
+  "ts_max": "2020-10-01 20:57:00",
+  "ts_bad": 0,
+  "n_src_ip": 73531,
+  "n_dst_ip": 3,
+  "neg_values": {
+   "Flow IAT Min": 59,
+   "Bwd IAT Min": 1,
+   "Init Fwd Win Byts": 136743,
+   "Init Bwd Win Byts": 73031
+  },
+  "protocol": {
+   "0": 73026,
+   "6": 63712,
+   "17": 5
+  },
+  "label_src_ips": {
+   "BFA": {
+    "192.168.3.130": 148,
+    "200.175.2.130": 147
+   },
+   "DDoS": {
+    "6.234.132.122": 1,
+    "143.97.107.22": 1,
+    "199.39.255.101": 1
+   },
+   "DoS": {
+    "200.175.2.130": 893,
+    "192.168.3.130": 252
+   },
+   "Probe": {
+    "192.168.3.130": 36951,
+    "200.175.2.130": 24806
+   },
+   "U2R": {
+    "192.168.3.130": 11,
+    "200.175.2.130": 6
+   }
+  }
+ }
+}

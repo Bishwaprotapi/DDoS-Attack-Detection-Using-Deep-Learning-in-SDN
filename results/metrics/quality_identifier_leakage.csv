@@ -1,0 +1,9 @@
+Label,rows,distinct_src_ip,distinct_dst_ip,src_ip_per_flow
+BFA,1405,3,4,0.002
+BOTNET,164,3,3,0.018
+DDoS,121942,121941,4,1.0
+DoS,53616,3,3,0.0
+Normal,68424,922,1075,0.013
+Probe,98129,4,7,0.0
+U2R,17,2,3,0.118
+Web-Attack,192,4,3,0.021

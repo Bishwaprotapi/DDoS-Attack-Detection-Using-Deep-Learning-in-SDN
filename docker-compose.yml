@@ -1,0 +1,14 @@
+services:
+  backend:
+    build: .
+    env_file: .env.example
+    ports: ["8000:8000"]
+    volumes: ["./backend/data:/app/backend/data"]
+  frontend:
+    image: node:22-alpine
+    working_dir: /app
+    volumes: ["./frontend:/app"]
+    command: sh -c "npm install && npm run dev -- --host"
+    ports: ["5173:5173"]
+    environment: [VITE_API=http://localhost:8000]
+    depends_on: [backend]

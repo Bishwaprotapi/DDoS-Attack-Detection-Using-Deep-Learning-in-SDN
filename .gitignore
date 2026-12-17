@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+# Node / frontend
+node_modules/
+frontend/dist/
+# Secrets & local DB
+.env
+*.db
+backend/data/*.db
+# Smoke-test outputs (NOT research results) and big caches
+results/_smoke/
+saved_models/**/_smoke/
+saved_models/_smoke/
+notebooks/smoke_executed.ipynb
+notebooks/full_executed.ipynb
+results/metrics/runs_cache.pkl
+*.log
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

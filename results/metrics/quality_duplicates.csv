@@ -1,0 +1,9 @@
+Label,rows,feature_duplicates,dup_share
+BFA,1405,28,0.02
+BOTNET,164,0,0.0
+DDoS,121942,120422,0.988
+DoS,53616,3306,0.062
+Normal,68424,4310,0.063
+Probe,98129,30989,0.316
+U2R,17,0,0.0
+Web-Attack,192,9,0.047

@@ -1,0 +1,6 @@
+@import "tailwindcss";
+body { background: #0b1220; color: #e5e7eb; font-family: ui-sans-serif, system-ui, sans-serif; }
+.card { @apply rounded-xl border border-slate-700/60 bg-slate-900/70 p-4 shadow; }
+.btn { @apply rounded-lg bg-cyan-600 px-3 py-2 text-sm font-medium text-white hover:bg-cyan-500 disabled:opacity-40; }
+.input { @apply rounded-lg border border-slate-600 bg-slate-800 px-2 py-1.5 text-sm; }
+th { @apply text-left text-xs uppercase tracking-wide text-slate-400; } td, th { @apply px-2 py-1; }

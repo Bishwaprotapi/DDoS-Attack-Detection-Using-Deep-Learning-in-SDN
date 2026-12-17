@@ -1,0 +1,9 @@
+class,index,train
+Normal,0,45056
+BFA,1,972
+BOTNET,2,115
+DDoS,3,1090
+DoS,4,35421
+Probe,5,47104
+U2R,6,12
+Web-Attack,7,128

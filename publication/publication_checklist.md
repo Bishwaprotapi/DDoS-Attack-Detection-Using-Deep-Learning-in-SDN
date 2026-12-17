@@ -1,0 +1,13 @@
+# Publication Checklist (honest status)
+- [x] Manuscript draft (DOCX, LaTeX source, PDF from Word) — generated from computed results.
+- [x] References verified via Crossref (30/34); entries 31–34 flagged in `research/literature_review.xlsx`.
+- [ ] **Literature breadth**: only 34 sources; run systematic searches (IEEE Xplore, ScienceDirect, ACM, Scopus, WoS) and reach ≥60 relevant verified references.
+- [ ] **Cross-dataset evaluation**: obtain and align a second SDN dataset (e.g. HLD-DDoSDN, DDoS attack SDN Dataset) or generate flows with a CICFlowMeter-compatible exporter in a Mininet lab.
+- [ ] **Live/emulated SDN experiment**: execute `sdn_integration/` in an isolated Linux lab; report as simulation.
+- [ ] More seeds (≥10) and nested/stratified resampling for stronger statistics; wider hyper-parameter search; GPU runs of full-size models (paper-size GCTNetwork hidden 768).
+- [ ] Verify GCTNetwork against the authors' code if released; verify Trans-KAN against the original papers' full text; locate a source for "HybridAttentionNet" or keep it as project-defined.
+- [ ] Novel contribution: currently methodological only. A new architectural component would need literature check + ablation.
+- [ ] Journal quartile/APC verification on SCImago/JCR; format to the Guide for Authors; LaTeX compile (no compiler was available here).
+- [ ] Plagiarism/similarity check (iThenticate/Turnitin) — not run.
+- [ ] AI-assistance disclosure per journal policy; author review of all text; ethics/data-availability statements; dataset licence check.
+- [ ] Authors/affiliations/funding/conflicts: placeholders only — fill by the author.

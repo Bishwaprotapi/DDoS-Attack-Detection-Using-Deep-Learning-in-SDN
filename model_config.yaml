@@ -1,0 +1,5 @@
+# Default hyper-parameters; tuned selections are in results/metrics/hyperparameter_tuning.csv and saved_models/*/*_meta.json
+HybridAttentionNet: {d: 64, dropout: 0.2, cnn_ch: 32, lstm_h: 32, provenance: project-defined}
+FT-Transformer: {d: 32, layers: 2, heads: 4, ffn_mult: 1.333, reference: Gorishniy et al. 2021 (arXiv:2106.11959)}
+GCTNetwork: {hidden: 64, snapshots: 4, window_flows: 64, reference: Kalafy et al. 2025 (doi:10.1038/s41598-025-32102-x)}
+Trans-KAN: {d: 16, layers: 1, kan_hidden: 16, grid: 4, order: 3, reference: adaptation of Fares et al. 2025 (doi:10.1016/j.eij.2025.100666) and Lu et al. (Brodogradnja)}

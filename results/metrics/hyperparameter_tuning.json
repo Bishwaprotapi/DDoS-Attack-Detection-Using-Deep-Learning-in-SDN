@@ -1,0 +1,86 @@
+[
+ {
+  "model": "HybridAttentionNet",
+  "cand": 0,
+  "hp": "[{\"d\": 64, \"dropout\": 0.2}, {\"lr\": 0.002}]",
+  "val_f1_macro": 0.8001041838668933,
+  "time_s": 48.27337646484375
+ },
+ {
+  "model": "HybridAttentionNet",
+  "cand": 1,
+  "hp": "[{\"d\": 96, \"dropout\": 0.3}, {\"lr\": 0.001}]",
+  "val_f1_macro": 0.7969749561141259,
+  "time_s": 36.92602729797363
+ },
+ {
+  "model": "HybridAttentionNet",
+  "cand": 2,
+  "hp": "[{\"d\": 64, \"dropout\": 0.1}, {\"lr\": 0.003}]",
+  "val_f1_macro": 0.8193606052500821,
+  "time_s": 41.71450662612915
+ },
+ {
+  "model": "FT-Transformer",
+  "cand": 0,
+  "hp": "[{\"d\": 32, \"layers\": 2}, {\"lr\": 0.002}]",
+  "val_f1_macro": 0.6735162440021071,
+  "time_s": 150.76304173469543
+ },
+ {
+  "model": "FT-Transformer",
+  "cand": 1,
+  "hp": "[{\"d\": 48, \"layers\": 2}, {\"lr\": 0.001}]",
+  "val_f1_macro": 0.6728897962382594,
+  "time_s": 176.9081928730011
+ },
+ {
+  "model": "FT-Transformer",
+  "cand": 2,
+  "hp": "[{\"d\": 32, \"layers\": 3}, {\"lr\": 0.002}]",
+  "val_f1_macro": 0.6573716199480442,
+  "time_s": 243.5134255886078
+ },
+ {
+  "model": "Trans-KAN",
+  "cand": 0,
+  "hp": "[{\"d\": 16, \"layers\": 1, \"kan_hidden\": 16, \"grid\": 4}, {\"lr\": 0.002}]",
+  "val_f1_macro": 0.4649302168148934,
+  "time_s": 231.145117521286
+ },
+ {
+  "model": "Trans-KAN",
+  "cand": 1,
+  "hp": "[{\"d\": 16, \"layers\": 2, \"kan_hidden\": 16, \"grid\": 4}, {\"lr\": 0.001}]",
+  "val_f1_macro": 0.4402118832258505,
+  "time_s": 394.1402678489685
+ },
+ {
+  "model": "Trans-KAN",
+  "cand": 2,
+  "hp": "[{\"d\": 16, \"layers\": 1, \"kan_hidden\": 32, \"grid\": 5}, {\"lr\": 0.002}]",
+  "val_f1_macro": 0.5254810476545564,
+  "time_s": 491.16584730148315
+ },
+ {
+  "model": "GCTNetwork",
+  "cand": 0,
+  "hp": "[{\"hidden\": 48}, {\"lr\": 0.002}]",
+  "val_f1_macro": 0.9014131343214992,
+  "time_s": 102.44131779670715
+ },
+ {
+  "model": "GCTNetwork",
+  "cand": 1,
+  "hp": "[{\"hidden\": 64}, {\"lr\": 0.002}]",
+  "val_f1_macro": 0.8687942298209205,
+  "time_s": 85.26545333862305
+ },
+ {
+  "model": "GCTNetwork",
+  "cand": 2,
+  "hp": "[{\"hidden\": 96}, {\"lr\": 0.001}]",
+  "val_f1_macro": 0.8592836214657545,
+  "time_s": 109.77496027946472
+ }
+]
